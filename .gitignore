@@ -1,0 +1,26 @@
+# Rahasia & konfigurasi lokal
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependensi & hasil build
+node_modules/
+dist/
+build/
+
+# Log
+*.log
+npm-debug.log*
+
+# File sistem OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
